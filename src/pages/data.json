@@ -1,0 +1,103 @@
+[
+  {
+    "id": 1,
+    "name": "Motion Edge Runner",
+    "category": "Running",
+    "color": "Black / Red",
+    "size": [7, 8, 9, 10, 11],
+    "price": 129.99,
+    "image": "/shoe1.jpg",
+    "description": "Built for performance and comfort, perfect for runners who never slow down."
+  },
+  {
+    "id": 2,
+    "name": "Motion Street Flow",
+    "category": "Lifestyle",
+    "color": "White / Grey",
+    "size": [6, 7, 8, 9, 10, 11],
+    "price": 119.99,
+    "image": "/shoe2.jpg",
+    "description": "Street-smart sneakers that blend urban edge with all-day comfort."
+  },
+  {
+    "id": 3,
+    "name": "Motion Drift",
+    "category": "Casual",
+    "color": "Beige / Cream",
+    "size": [6, 7, 8, 9, 10],
+    "price": 99.99,
+    "image": "/shoe3.jpg",
+    "description": "Minimalist design for effortless everyday wear and timeless style."
+  },
+  {
+    "id": 4,
+    "name": "Motion AeroX",
+    "category": "Performance",
+    "color": "Blue / Silver",
+    "size": [7, 8, 9, 10, 12],
+    "price": 149.99,
+    "image": "/shoe4.jpg",
+    "description": "Lightweight and responsive sneaker engineered for serious speed."
+  },
+  {
+    "id": 5,
+    "name": "Motion Pulse Core",
+    "category": "Training",
+    "color": "Grey / Orange",
+    "size": [7, 8, 9, 10, 11],
+    "price": 109.99,
+    "image": "/shoe5.jpg",
+    "description": "All-round training shoe built to handle every workout with stability."
+  },
+  {
+    "id": 6,
+    "name": "Motion Urban One",
+    "category": "Lifestyle",
+    "color": "Black / White",
+    "size": [6, 7, 8, 9, 10, 11],
+    "price": 114.99,
+    "image": "/shoe6.jpg",
+    "description": "Designed for city movement — bold design, lightweight comfort."
+  },
+  {
+    "id": 7,
+    "name": "Motion Velocity Pro",
+    "category": "Running",
+    "color": "Red / Black",
+    "size": [7, 8, 9, 10, 11],
+    "price": 139.99,
+    "image": "/shoe7.jpg",
+    "description": "Responsive sole technology that pushes your stride to the limit."
+  },
+  {
+    "id": 8,
+    "name": "Motion HyperFlex",
+    "category": "Performance",
+    "color": "Green / Black",
+    "size": [8, 9, 10, 11, 12],
+    "price": 159.99,
+    "image": "/shoe8.jpg",
+    "description": "Engineered mesh upper for ultimate flexibility and airflow."
+  },
+  {
+    "id": 9,
+    "name": "Motion TrailGrip",
+    "category": "Outdoor",
+    "color": "Olive / Black",
+    "size": [7, 8, 9, 10, 11, 12],
+    "price": 124.99,
+    "image": "/shoe9.jpg",
+    "description": "Tough traction and durable materials for off-road adventures."
+  },
+  {
+    "id": 10,
+    "name": "Motion ZenStep",
+    "category": "Casual",
+    "color": "White / Beige",
+    "size": [6, 7, 8, 9, 10],
+    "price": 104.99,
+    "image": "/shoe10.jpg",
+    "description": "Clean design meets soft cushioning for peaceful everyday motion."
+  }
+
+]
